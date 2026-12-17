@@ -1,12 +1,42 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ReminderDowmload</title>
-    <meta http-equiv="refresh" content="0; url=https://drive.google.com/file/d/1b-f5SzSfhjFrGhZ4tzHeUjQ_g0eYFXH9/view?usp=sharing" />
+    <title>ReminderDownload</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+        }
+        html,body{
+            background-color:black;
+            color:white;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            width:100%;
+            height:100%;
+            font-size:15px;
+        }
+        @media (min-width: 1024px) {
+            html,body{
+                font-size:40px;
+            }
+        }
+    </style>
 </head>
 <body>
-    
+    <a href="reminder.apk"style="text-decoration:none;color:black;background-color:white;width:50%;height:60px;display:flex;justify-content:center;align-items:center;">pobierz reminder.</a>
+    <script>
+        isAndroid=/Android/i.test(navigator.userAgent)
+        isIos=/iPad|iPhone|iPod/.test(navigator.platform)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)
+        if(!isAndroid){
+            document.body.innerHTML="pobranie apki chyba jest możliwe na urządzeniach z android.<br><br>app download is i guess available on devices with android."
+            document.body.style.display="flex"
+            document.body.style.justifyContent="center"
+            document.body.style.alignItems="center"
+        }
+    </script>
 </body>
 </html>
